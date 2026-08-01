@@ -1,0 +1,20 @@
+[
+  {
+    "userName": "Yousif",
+    "age": 22,
+    "email": "y@g.com",
+    "id": 1
+  },
+  {
+    "userName": "ziad",
+    "age": 20,
+    "email": "z@g.com",
+    "id": 2
+  },
+  {
+    "userName": "fady",
+    "age": 20,
+    "email": "f@g.com",
+    "id": 3
+  }
+]
